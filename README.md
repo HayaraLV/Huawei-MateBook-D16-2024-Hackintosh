@@ -1,7 +1,7 @@
 # Huawei MateBook D 16 2024 (MCLG-XX) — OpenCore EFI
 
 Готовая конфигурация загрузчика **OpenCore 1.0.8 (RELEASE)** для ноутбука **Huawei MateBook D 16 2024** (платформа MCLG) на базе процессора Intel Core 13-го поколения с поддержкой **macOS Tahoe 26.7.1**.
-
+![screenshot]
 > **Важно / Important:** Перед использованием обязательно сгенерируйте собственные серийные номера (`MLB`, `ROM`, `SystemSerialNumber`, `SystemUUID`) для модели **MacBookPro16,2** через [GenSMBIOS](https://github.com/corpnewt/gensmbios) и впишите их в `EFI/OC/config.plist` (`PlatformInfo -> Generic`).
 
 ---
