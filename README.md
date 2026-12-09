@@ -4,7 +4,8 @@
 
 ![macOS Tahoe 26.7.1 on Huawei MateBook D 16 2024](screenshot.png)
 
-.
+---
+
 > **Важно / Important:** Перед использованием обязательно сгенерируйте собственные серийные номера (`MLB`, `ROM`, `SystemSerialNumber`, `SystemUUID`) для модели **MacBookPro16,2** через [GenSMBIOS](https://github.com/corpnewt/gensmbios) и впишите их в `EFI/OC/config.plist` (`PlatformInfo -> Generic`).
 
 ---
