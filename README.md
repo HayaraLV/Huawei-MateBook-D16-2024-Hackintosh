@@ -96,8 +96,8 @@ sudo pmset -b lowpowermode 1
 
 ## 🙏 Credits
 
-* [Acidanthera](https://github.com) for OpenCore, Lilu, VirtualSMC, AppleALC, VoodooPS2, and NVMeFix.
-* [b00t0x](https://github.com) for `WhateverXe` enabling Intel Xe graphics and Metal acceleration.
-* [1Revenger1](https://github.com) for `ECEnabler`.
-* [VoodooI2C](https://github.com) for I2C touchpad support.
-* [OpenIntelWireless](https://github.com) for Intel Wi-Fi and Bluetooth kexts.
+* [Acidanthera](https://github.com/Acidanthera) for OpenCore, Lilu, VirtualSMC, AppleALC, VoodooPS2, and NVMeFix.
+* [b00t0x](https://github.com/b00t0x) for `WhateverXe` enabling Intel Xe graphics and Metal acceleration.
+* [1Revenger1](https://github.com/1Revenger1) for `ECEnabler`.
+* [VoodooI2C](https://github.com/VoodooI2C) for I2C touchpad support.
+* [OpenIntelWireless](https://github.com/OpenIntelWireless) for Intel Wi-Fi and Bluetooth kexts.
