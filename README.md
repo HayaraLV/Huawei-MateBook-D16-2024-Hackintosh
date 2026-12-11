@@ -11,7 +11,7 @@ Ready-to-use **OpenCore 1.0.8 (RELEASE)** configuration for **Huawei MateBook D 
 ---
 
 > [!IMPORTANT]
-> Before booting, you **must** generate your own unique SMBIOS values (`MLB`, `ROM`, `SystemSerialNumber`, `SystemUUID`) for **`MacBookPro16,2`** using [GenSMBIOS](https://github.com) and enter them into `EFI/OC/config.plist` (`PlatformInfo -> Generic`).
+> Before booting, you **must** generate your own unique SMBIOS values (`MLB`, `ROM`, `SystemSerialNumber`, `SystemUUID`) for **`MacBookPro16,2`** using [GenSMBIOS](https://github.com/corpnewt/gensmbios) and enter them into `EFI/OC/config.plist` (`PlatformInfo -> Generic`).
 
 ---
 
@@ -70,8 +70,8 @@ Ready-to-use **OpenCore 1.0.8 (RELEASE)** configuration for **Huawei MateBook D 
 
 ### Step 1: Prepare the EFI Folder
 1. Download the **v2.0.0** release archive and extract the `EFI` folder.
-2. Open `EFI/OC/config.plist` using [ProperTree](https://github.com) or OpenCore Configurator.
-3. Generate serial numbers for **`MacBookPro16,2`** via [GenSMBIOS](https://github.com) and fill in `PlatformInfo -> Generic`:
+2. Open `EFI/OC/config.plist`.
+3. Generate serial numbers for **`MacBookPro16,2`** via [GenSMBIOS](https://github.com/corpnewt/gensmbios) and fill in `PlatformInfo -> Generic`:
    * `MLB`
    * `ROM`
    * `SystemSerialNumber`
@@ -81,7 +81,7 @@ Ready-to-use **OpenCore 1.0.8 (RELEASE)** configuration for **Huawei MateBook D 
 
 ### Step 2: Enable Metal Hardware Acceleration
 After booting into macOS with this EFI, install the userspace graphics driver package:
-1. Download the latest `.pkg` installer from [WhateverXe-Graphics Releases](https://github.com).
+1. Download the latest `.pkg` installer from [WhateverXe-Graphics Releases](https://github.com/b00t0x/WhateverXe-Graphics/releases).
 2. Run the installer in macOS and follow the on-screen instructions (SIP is already configured appropriately via `csr-active-config` in `config.plist`).
 3. Reboot your laptop — full **Metal** acceleration and UI translucency will be active.
 
