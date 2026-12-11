@@ -91,6 +91,12 @@ sudo pmset -a standby 0 autopoweroff 0 powernap 0 tcpkeepalive 0 proximitywake 0
 sudo pmset -b lowpowermode 1
 ```
 
+### Step 4: Seamless Boot — Hide OpenCore Picker (Optional)
+For a cleaner boot straight from the Huawei logo to the Apple logo:
+1. Open `EFI/OC/config.plist` and navigate to `Misc -> Boot`.
+2. Set **`ShowPicker`** to `false` (keep **`PollAppleHotKeys`** set to `true`).
+3. To access macOS Recovery or Reset NVRAM later, simply press **`Esc`** (or `Spacebar`) as soon as the Huawei logo appears on startup.
+
 ---
 
 ## 🙏 Credits
