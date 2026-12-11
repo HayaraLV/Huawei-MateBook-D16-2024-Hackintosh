@@ -1,7 +1,5 @@
 # Huawei MateBook D 16 2024 (MCLG-XX) — OpenCore EFI (v2.0.0)
 
-**🇺🇸 English** | [🇷🇺 Русский](README_RU.md)
-
 Ready-to-use **OpenCore 1.0.8 (RELEASE)** configuration for **Huawei MateBook D 16 2024** (MCLG platform, Intel Core 13th Gen) running **macOS Tahoe 26.7.1**.
 
 ---
@@ -18,7 +16,7 @@ Ready-to-use **OpenCore 1.0.8 (RELEASE)** configuration for **Huawei MateBook D 
 ## ✨ What's New in v2.0.0
 
 * **Fast Cold Boot (~33 seconds):** Resolved a 90+ second boot delay caused by Embedded Controller (`HWEC`) mutex timeouts and `IOSMBusController` polling during early kernel initialization.
-* **Native Battery & Charging (`SSDT-BATT.aml` + `ECEnabler.kext`):** Accurate battery percentage, cycle count, capacity reporting, AC adapter detection, and automatic **Low Power Mode** switching on battery power.
+* **Native Battery & Charging (`SSDT-BATT.aml` + `ECEnabler.kext`):** Accurate battery percentage, cycle count, capacity reporting, AC adapter detection, and automatic **Low Power Mode** switching on battery power (~5–6 hours of real-world mixed workload).
 * **Cleaned Configuration:** Removed leftover patches and comments from donor configs (Dell / ThinkPad X1 Carbon), enabled `DisableRtcChecksum`, and documented `pmset` power management tweaks to prevent black-screen freezes on idle.
 
 ---
@@ -31,6 +29,7 @@ Ready-to-use **OpenCore 1.0.8 (RELEASE)** configuration for **Huawei MateBook D 
 | **macOS Version** | macOS Tahoe 26.7.1 |
 | **Bootloader** | OpenCore 1.0.8 (RELEASE) |
 | **Cold Boot Time** | **~33 seconds** (from power button to desktop) |
+| **Battery Life** | **~5–6 hours** (real-world mixed workload: IDE/coding, browser, VPN, Telegram, music) |
 | **Processor (CPU)** | Intel Core i5-13420H (Raptor Lake-H) |
 | **Graphics (iGPU)** | Intel UHD Graphics (48EU) — **Metal 3 / QE/CI** |
 | **Memory (RAM)** | 16 GB LPDDR4X |
@@ -47,7 +46,7 @@ Ready-to-use **OpenCore 1.0.8 (RELEASE)** configuration for **Huawei MateBook D 
 * **Fast Cold Boot (~33s):** Clean kernel initialization without EC or SMBus timeout hangs.
 * **Graphics & Full Metal Acceleration:** Full hardware acceleration (**Metal / QE/CI**) on Intel UHD Graphics 48EU via `WhateverXe.kext`, UI transparency, smooth animations, and native brightness control (`SSDT-PNLF.aml`, `BrightnessKeys.kext`).
 * **CPU & Power Management:** Native multi-core scaling, Turbo Boost, and power management (`SSDT-PLUG-ALT.aml`, `ProvideCurrentCpuInfo`).
-* **Battery & AC Charging:** Accurate battery percentage, cycle count, real-time AC power detection, and automatic **Low Power Mode** on battery (`SSDT-BATT.aml`, `ECEnabler.kext`, `SMCBatteryManager.kext`).
+* **Battery & AC Charging (~5–6h Real-World Use):** Accurate battery percentage, cycle count, real-time AC power detection, and automatic **Low Power Mode** on battery (`SSDT-BATT.aml`, `ECEnabler.kext`, `SMCBatteryManager.kext`).
 * **Audio Output:** Built-in stereo speakers work out of the box (`AppleALC.kext` with `alcid=15` + `SimpleHDA.kext`).
 * **Webcam:** Built-in camera works in FaceTime, Photo Booth, and browsers (`USBMap.kext`, internal port `HS05`).
 * **Keyboard, Hotkeys & Touchpad:** Internal PS/2 keyboard, full multi-touch gestures (`VoodooI2C` + `VoodooI2CHID`, `SSDT-TPDX.aml`), and Huawei multimedia Fn hotkeys (`SSDT-HWFN.aml`).
