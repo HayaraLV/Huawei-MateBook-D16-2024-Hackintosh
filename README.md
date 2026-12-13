@@ -31,7 +31,7 @@ A carefully crafted, everyday-usable OpenCore configuration for the **Huawei Mat
 |--------------------------|-------------------------|
 | Cold boot time           | ~30–33 seconds          |
 | Battery life             | ~5–6 hours              |
-| Graphics acceleration    | Metal 3                 |
+| Graphics acceleration    | Metal 2                 |
 | Internal display         | 1920 × 1200             |
 | Graphics                 | Intel UHD · 48 EU       |
 | OpenCore                 | 1.0.8 RELEASE           |
