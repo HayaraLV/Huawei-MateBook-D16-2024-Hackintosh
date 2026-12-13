@@ -106,3 +106,13 @@ For a cleaner boot straight from the Huawei logo to the Apple logo:
 * [1Revenger1](https://github.com/1Revenger1) for `ECEnabler`.
 * [VoodooI2C](https://github.com/VoodooI2C) for I2C touchpad support.
 * [OpenIntelWireless](https://github.com/OpenIntelWireless) for Intel Wi-Fi and Bluetooth kexts.
+
+## ❓ FAQ & Troubleshooting
+
+* **Why is the built-in microphone not working?**
+  Huawei uses Intel Smart Sound Technology (Intel SST) for the internal mic array, which has no driver support in macOS. Use any USB-C/USB-A microphone, external DAC/headset, or Bluetooth headset (AirPods / FreeBuds work great).
+* **Animations in Safari feel slightly choppy on heavy pages.**
+  This is a known WebKit quirk with `WhateverXe`. Open **Safari -> Settings -> Advanced -> Show features for web developers**, go to **Feature Flags**, and disable **`GPU Process: DOM Rendering`** and **`GPU Process: Canvas Rendering`**, then restart Safari.
+* **Can I hide the OpenCore boot menu (Picker)?**
+  Yes. Set `Misc -> Boot -> ShowPicker` to `false` in `config.plist` while keeping `PollAppleHotKeys` set to `true`. You can still access Recovery or Reset NVRAM anytime by pressing **`Esc`** right when the Huawei logo appears.
+
