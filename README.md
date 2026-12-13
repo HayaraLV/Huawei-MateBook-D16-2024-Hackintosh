@@ -303,4 +303,3 @@ Huawei MateBook D 16 2024 · macOS Tahoe · OpenCore
 <!-- <img src="screenshots/logo.png" alt="Logo" width="120"> -->
 
 </div>
-```
