@@ -121,7 +121,7 @@ This configuration relies on **WhateverXe** to deliver full Metal 2 support.
 </div>
 
 > **Bench issue**  
-> Issue (Fixing, CPU Stress ~ < 60%)
+> Issue Fixed. (Single-Core: 812 → 1250 +53.9%, Multi-Core: 4001 → 6013 +50.3%)
    
 ---
 
