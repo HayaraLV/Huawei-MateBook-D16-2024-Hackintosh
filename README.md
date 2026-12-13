@@ -4,7 +4,7 @@
 
 **macOS Tahoe on hardware it was never meant to run on.**
 
-A carefully crafted, everyday-usable OpenCore configuration for the **Huawei MateBook D 16 2024 (MCLG-XX)** with full **Metal 3** acceleration on Intel UHD Graphics (48 EU).
+A carefully crafted, everyday-usable OpenCore configuration for the **Huawei MateBook D 16 2024 (MCLG-XX)** with full **Metal 2** acceleration on Intel UHD Graphics (48 EU).
 
 <br>
 
@@ -73,7 +73,7 @@ This is not just another EFI that boots. It is a fully optimized configuration d
 | Component                        | Status     |
 |----------------------------------|------------|
 | Intel UHD Graphics acceleration  | 🟢 Working |
-| Metal 3 / QE/CI                  | 🟢 Working |
+| Metal 2 / QE/CI                  | 🟢 Working |
 | Internal display                 | 🟢 Working |
 | Brightness control               | 🟢 Working |
 | CPU power management             | 🟢 Working |
@@ -102,10 +102,10 @@ This is not just another EFI that boots. It is a fully optimized configuration d
 
 One of the core challenges of this project was achieving proper hardware acceleration on the integrated Intel UHD Graphics (Raptor Lake).
 
-This configuration relies on **WhateverXe** to deliver full Metal 3 support.
+This configuration relies on **WhateverXe** to deliver full Metal 2 support.
 
 **Features**
-- Metal 3 support
+- Metal 2 support
 - Hardware-accelerated rendering
 - Smooth macOS animations and visual effects
 - Native 1920 × 1200 resolution
@@ -259,7 +259,7 @@ Huawei-MateBook-D16-2024-Hackintosh/
 |------------|----------------------------------------------------------------------------|
 | **v2.1.0** | EFI size reduction (~10 MB), slimmed firmware, cleaned kexts, RTC improvements |
 | **v2.0.0** | Graphics acceleration, boot optimization (~30–33 s), battery & power management |
-| **v1.0.0** | Initial working OpenCore 1.0.8 configuration with Metal 3                  |
+| **v1.0.0** | Initial working OpenCore 1.0.8 configuration with Metal 2                  |
 
 See [CHANGELOG.md](CHANGELOG.md) for full details.
 
