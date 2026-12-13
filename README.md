@@ -118,6 +118,7 @@ This configuration relies on **WhateverXe** to deliver full Metal 2 support.
 <img src="screenshots/metal.png" alt="Metal Support" width="320">
 &nbsp;&nbsp;
 <img src="screenshots/geekbench-cpu.png" alt="CPU Benchmark" width="320">
+   ⚠️ Issue (Fixing)
 </div>
 
 ---
