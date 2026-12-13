@@ -1,25 +1,17 @@
 <div align="center">
 
-# 🍏 Huawei MateBook D 16 2024 — OpenCore EFI
+# 🍏 Huawei MateBook D 16 2024 (MCLG-XX)
 
-**Clean, lightweight, daily-driver macOS Tahoe configuration for Huawei MateBook D 16 2024 (`MCLG-XX`)**
-
-<p>
-  <img src="https://shields.io" alt="OpenCore 1.0.8">
-  <img src="https://shields.io" alt="macOS Tahoe 26.7.1">
-  <img src="https://shields.io" alt="Metal 3">
-  <img src="https://shields.io" alt="Release v2.1.0">
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenCore-1.0.8-007AFF?style=for-the-badge&logo=apple&logoColor=white" />
+  <img src="https://img.shields.io/badge/macOS-Tahoe_26.7.1-111111?style=for-the-badge&logo=macos&logoColor=white" />
+  <img src="https://img.shields.io/badge/GPU-Metal_3_4_QE/CI-2EA44F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Version-v2.1.0-F5820B?style=for-the-badge" />
 </p>
 
-<p>
-  <a href="#-whats-new-in-v210">What's New</a> •
-  <a href="#-hardware--performance">Specs</a> •
-  <a href="#-status-overview">What Works</a> •
-  <a href="#-installation--post-install">Installation</a> •
-  <a href="#-faq--troubleshooting">FAQ</a>
-</p>
+<i>Fast, lightweight, daily-driver OpenCore EFI for Huawei MateBook D 16 2024 (Intel 13th Gen)</i><br/><br/>
 
-<img src="screenshot.png" alt="macOS Tahoe 26.7.1 on Huawei MateBook D 16 2024" width="88%">
+<img src="screenshot.png" alt="macOS Tahoe" width="88%" />
 
 </div>
 
