@@ -36,5 +36,5 @@ All notable changes to the **Huawei MateBook D 16 2024 (MCLG-XX) OpenCore EFI** 
 
 ### Added
 * Initial **OpenCore 1.0.8** bootable configuration for **Huawei MateBook D 16 2024** (`i5-13420H`).
-* **Metal 3 / QE/CI** hardware acceleration via `WhateverXe` + `WhateverXe-Graphics`.
+* **Metal 2 / QE/CI** hardware acceleration via `WhateverXe` + `WhateverXe-Graphics`.
 * Working I2C touchpad (`BLTP7840`), Huawei Fn hotkeys, Intel AX211 Wi-Fi/Bluetooth, webcam, and stereo speakers.
