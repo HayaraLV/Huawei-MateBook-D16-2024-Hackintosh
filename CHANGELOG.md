@@ -2,6 +2,14 @@
 
 All notable changes to the **Huawei MateBook D 16 2024 (MCLG-XX) OpenCore EFI** project will be documented in this file.
 
+## [v2.1.0] — 2026-12-13
+
+## Changed & Optimized
+
+• Custom Slim IntelBluetoothFirmware.kext (1.1 MB vs 11.1 MB): Compiled a custom build from source containing only ibt-19-* firmware binaries for the Intel AX211 CNVi Bluetooth controller (0x8087:0x0026), reducing total EFI footprint by ~10 MB.
+• Trimmed Kext Info.plist Personalities: Stripped unused device/codec entries from IntelBluetoothFirmware.kext, AirportItlwm.kext (locked to 0x51F18086), and AppleALC.kext (Conexant / Layout 15 only) for faster IOKit matching during boot.
+• Configuration & Bundle Cleanup: Enabled DisableRtcChecksum, removed unused VoodooPS2Trackpad.kext plugin from VoodooPS2Controller.kext, and stripped all leftover donor comments from config.plist.
+
 ## [v2.0.0] — 2026-12-13
 
 ### Added
