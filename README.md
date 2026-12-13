@@ -1,196 +1,106 @@
- <div align="center">
-<img src="https://img.shields.io/badge/HAYARA-OPEN_SOURCE-8B5CF6?style=for-the-badge&labelColor=09090B" />
+Huawei MateBook D 16 2024 — Hackintosh
 
-Huawei MateBook D 16
+macOS Tahoe on hardware it was never meant to run on.
 
-Hackintosh
+A custom-built Hackintosh configuration for the Huawei MateBook D 16 2024 (MCLG-XX).
 
-macOS Tahoe. On hardware it was never meant to run on.
+Built, tested and optimized to bring macOS Tahoe to a laptop that was never designed to run it.
 
-<p>
-  <img src="https://img.shields.io/badge/macOS-Tahoe_26.7.1-111111?style=for-the-badge&logo=apple&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCore-1.0.8-4F46E5?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/EFI-v2.1.0-7C3AED?style=for-the-badge" />
-</p>
-<p>
-  <img src="https://img.shields.io/github/stars/HayaraLV/Huawei-MateBook-D16-2024-Hackintosh?style=flat-square&color=8B5CF6&label=STARS" />
-  <img src="https://img.shields.io/github/forks/HayaraLV/Huawei-MateBook-D16-2024-Hackintosh?style=flat-square&color=6366F1&label=FORKS" />
-  <img src="https://img.shields.io/github/last-commit/HayaraLV/Huawei-MateBook-D16-2024-Hackintosh?style=flat-square&color=8B5CF6&label=UPDATED" />
-</p>
-<br>
-
-A complete Hackintosh project for the Huawei MateBook D 16 2024 (MCLG-XX).
-
-Built, tested and optimized to turn an ordinary Huawei laptop into a surprisingly capable macOS machine.
-
-<br>
-<a href="https://github.com/HayaraLV/Huawei-MateBook-D16-2024-Hackintosh/releases/latest">
-  <img src="https://img.shields.io/badge/⬇_GET_THE_EFI-7C3AED?style=for-the-badge&labelColor=09090B" />
-</a>
-&nbsp;
-<a href="https://github.com/HayaraLV/Huawei-MateBook-D16-2024-Hackintosh/issues">
-  <img src="https://img.shields.io/badge/REPORT_AN_ISSUE-27272A?style=for-the-badge&labelColor=09090B" />
-</a>
-</div>
+Download EFI · Report an issue · View changelog
 
 ⸻
 
-<div align="center">
+✨ Project Highlights
 
-THE RESULT
+Achievement	Result
+Cold boot time	~33 seconds
+Battery life	~5–6 hours
+Graphics acceleration	Metal 3
+Internal display	1920 × 1200
+Graphics	Intel UHD · 48 EU
+OpenCore	1.0.8 RELEASE
 
-Not just booting. Actually usable.
+This is not just an EFI that boots macOS. It is a configuration developed and tested for everyday use.
 
-</div>
-<table>
-<tr>
-<td align="center" width="33%">
-<h1>33s</h1>
-<b>Cold Boot</b>
-<br>
-<sub>Optimized startup</sub>
-</td>
-<td align="center" width="33%">
-<h1>5–6h</h1>
-<b>Battery Life</b>
-<br>
-<sub>Mixed daily usage</sub>
-</td>
-<td align="center" width="33%">
-<h1>Metal 3</h1>
-<b>Graphics</b>
-<br>
-<sub>Hardware acceleration</sub>
-</td>
-</tr>
-</table>
-<table>
-<tr>
-<td align="center" width="50%">
-<b>1920 × 1200</b>
-<br>
-<sub>Native internal display</sub>
-</td>
-<td align="center" width="50%">
-<b>48 EU</b>
-<br>
-<sub>Intel UHD Graphics</sub>
-</td>
-</tr>
-</table>
+💻 Hardware
 
-Every number above comes from testing on the actual Huawei MateBook D 16 2024.
-
-⸻
-
-01 / THE PROJECT
-
-Most Hackintosh configurations aim to reach the macOS desktop.
-
-This project goes further.
-
-The objective was to make macOS Tahoe practical for everyday use on the Huawei MateBook D 16 2024 — with graphics acceleration, functional input devices, wireless connectivity, battery reporting and a carefully optimized boot process.
-
-The result is a custom OpenCore EFI configuration developed specifically for the MCLG-XX platform.
-
-No generic laptop EFI. No random collection of kexts. A configuration built around one machine.
-
-02 / HARDWARE
-
-THE MACHINE BEHIND THE PROJECT
-
-Component	Hardware
-Device	Huawei MateBook D 16 2024
+Component	Specification
+Laptop	Huawei MateBook D 16 2024
 Platform	MCLG-XX
-Processor	Intel Core i5-13420H
-CPU layout	4 P-cores + 4 E-cores
-Graphics	Intel UHD Graphics
-GPU	48 Execution Units
-Memory	16 GB LPDDR4X
-Storage	WD PC SN740 · 512 GB
+CPU	Intel Core i5-13420H
+CPU architecture	4 P-cores + 4 E-cores
+iGPU	Intel UHD Graphics
+Execution Units	48 EU
+RAM	16 GB LPDDR4X
+SSD	WD PC SN740 512 GB
 Display	1920 × 1200
 Wireless	Intel CNVi
 Audio	Conexant
 Touchpad	I2C HID
 
-03 / COMPATIBILITY
+🧩 Compatibility
 
-WHAT ACTUALLY WORKS
+Working
 
-<table>
-<thead>
-<tr>
-<th align="left">Component</th>
-<th align="center">Status</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>Intel UHD Graphics acceleration</td><td align="center">🟢 Working</td></tr>
-<tr><td>Metal 3 / QE/CI</td><td align="center">🟢 Working</td></tr>
-<tr><td>Internal display</td><td align="center">🟢 Working</td></tr>
-<tr><td>Brightness control</td><td align="center">🟢 Working</td></tr>
-<tr><td>CPU power management</td><td align="center">🟢 Working</td></tr>
-<tr><td>Battery monitoring</td><td align="center">🟢 Working</td></tr>
-<tr><td>Keyboard and Fn keys</td><td align="center">🟢 Working</td></tr>
-<tr><td>Multitouch trackpad</td><td align="center">🟢 Working</td></tr>
-<tr><td>Wi-Fi</td><td align="center">🟢 Working</td></tr>
-<tr><td>Bluetooth</td><td align="center">🟢 Working</td></tr>
-<tr><td>Audio output</td><td align="center">🟢 Working</td></tr>
-<tr><td>Webcam</td><td align="center">🟢 Working</td></tr>
-<tr><td>USB ports</td><td align="center">🟢 Working</td></tr>
-<tr><td>HDMI output</td><td align="center">🔴 Not working</td></tr>
-<tr><td>Built-in microphone</td><td align="center">🔴 Not working</td></tr>
-<tr><td>Fingerprint reader</td><td align="center">🔴 Not working</td></tr>
-<tr><td>AirDrop / Handoff</td><td align="center">🟡 Unsupported</td></tr>
-<tr><td>S0ix deep sleep</td><td align="center">🟡 Limited</td></tr>
-</tbody>
-</table>
+Component	Status
+Intel UHD Graphics acceleration	🟢 Working
+Metal 3 / QE/CI	🟢 Working
+Internal display	🟢 Working
+Brightness control	🟢 Working
+CPU power management	🟢 Working
+Battery monitoring	🟢 Working
+Keyboard and Fn keys	🟢 Working
+Multitouch trackpad	🟢 Working
+Wi-Fi	🟢 Working
+Bluetooth	🟢 Working
+Audio output	🟢 Working
+Webcam	🟢 Working
+USB ports	🟢 Working
 
-04 / GRAPHICS
+Not working / Limited
 
-THE BIGGEST TECHNICAL CHALLENGE
+Component	Status
+HDMI output	🔴 Not working
+Built-in microphone	🔴 Not working
+Fingerprint reader	🔴 Not working
+AirDrop / Handoff	🟡 Unsupported
+S0ix deep sleep	🟡 Limited
 
-Intel UHD Graphics is one of the most important parts of this build.
+🎮 Graphics Acceleration
 
-Instead of running macOS with basic display output, this configuration uses WhateverXe to provide graphics acceleration.
+One of the biggest challenges of this project was getting the integrated Intel UHD Graphics working properly.
 
-<div align="center">
-<img src="https://img.shields.io/badge/GRAPHICS-ACCELERATED-16A34A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/API-Metal_3-6366F1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DISPLAY-1920×1200-8B5CF6?style=for-the-badge" />
-</div>
+This configuration uses WhateverXe to provide hardware graphics acceleration.
 
-What this enables:
+Features
 
-* Hardware-accelerated rendering.
 * Metal 3 support.
-* Smooth interface animations.
+* Hardware-accelerated rendering.
+* Smooth macOS animations.
 * Transparency and visual effects.
-* Native internal display resolution.
+* Native 1920 × 1200 resolution.
 
-Required component: WhateverXe Graphics
+Required graphics component:
 
-[!IMPORTANT]
-This configuration relies on WhateverXe. Do not blindly replace it with WhateverGreen or unrelated graphics patches.
+* WhateverXe Graphics — Releases
+* WhateverXe — Developer
 
-05 / PERFORMANCE & POWER
+Important: This EFI is configured specifically for WhateverXe. Do not blindly replace it with WhateverGreen or unrelated graphics patches.
 
-LESS WAITING. MORE USING.
+⚡ Performance & Power Management
 
 Boot optimization
 
-The boot process was optimized through multiple iterations.
+The boot process has gone through multiple optimization stages.
 
-A major part of this work involved addressing delays related to HWEC mutex handling and IOSMBusController initialization.
+A significant part of the work involved addressing delays related to:
 
-<div align="center">
-<h1>~33 seconds</h1>
+* HWEC mutex handling.
+* IOSMBusController initialization.
+* Unnecessary initialization delays.
+* OpenCore configuration cleanup.
 
-Measured cold boot time
-
-From the OpenCore selection process to macOS startup.
-
-</div>
+Measured cold boot time: approximately 30–33 seconds.
 
 Battery optimization
 
@@ -202,30 +112,51 @@ Battery capacity	56 Wh
 Low Power Mode	Enabled on battery
 Power management	Optimized
 
-The project prioritizes practical battery life rather than chasing benchmark numbers.
+The following commands represent the power settings used by this configuration:
 
-06 / INSTALLATION
+sudo pmset -a standby 0
+sudo pmset -a autopoweroff 0
+sudo pmset -a powernap 0
+sudo pmset -a tcpkeepalive 0
+sudo pmset -a proximitywake 0
+sudo pmset -b lowpowermode 1
 
-GETTING STARTED
+Note: These settings prioritize predictable behavior and battery life. They may affect sleep, network wake and other power-management features.
+
+📦 Installation
 
 [!CAUTION]
-This EFI is hardware-specific. Keep your original EFI and a working recovery option. Never use another person’s SMBIOS identifiers.
+This EFI is hardware-specific. Always keep your original EFI and a working recovery option. Never reuse another person’s SMBIOS identifiers.
 
-Step 1 — Download
+1. Download EFI
 
-Get the latest release from the Releases page.
+Get the latest release:
 
-Download EFI
+Download the latest EFI
 
-Step 2 — Extract
+2. Extract the archive
 
-Extract the archive and unpack every nested .kext.zip file into its corresponding .kext bundle.
+Extract the downloaded archive.
 
-Step 3 — Generate SMBIOS
+Some kexts are distributed as .kext.zip files. Extract each archive so that OpenCore can access the actual .kext bundle.
 
-Use GenSMBIOS to generate your own identifiers.
+Example:
 
-Update:
+EFI/
+└── OC/
+    └── Kexts/
+        ├── Lilu.kext/
+        ├── WhateverXe.kext/
+        ├── AppleALC.kext/
+        └── ...
+
+Do not leave .kext.zip archives inside the Kexts directory.
+
+3. Generate your own SMBIOS
+
+Use GenSMBIOS to generate unique identifiers.
+
+Update these fields in config.plist:
 
 * SystemProductName
 * SystemSerialNumber
@@ -235,32 +166,43 @@ Update:
 
 The configuration uses MacBookPro16,2 as its SMBIOS model.
 
-Step 4 — Install EFI
+4. Install EFI
 
-Copy the EFI folder to your USB drive’s EFI partition and verify the folder structure.
+1. Mount the EFI partition of your USB drive.
+2. Copy the project EFI folder.
+3. Verify the OpenCore directory structure.
+4. Boot through OpenCore.
+5. Perform Reset NVRAM if required.
 
-Step 5 — Install graphics support
+5. Install graphics support
 
-Install the required WhateverXe Graphics package according to its documentation.
+Install the required WhateverXe Graphics package according to its official instructions.
 
-Step 6 — Boot
+6. First boot
 
-Boot through OpenCore, reset NVRAM if required, and verify your hardware.
+After installation, verify:
 
-07 / KNOWN LIMITATIONS
+* Graphics acceleration.
+* Internal display and brightness.
+* Keyboard and trackpad.
+* Wi-Fi and Bluetooth.
+* Audio output.
+* Battery reporting.
+
+⚠️ Known Limitations
 
 Not everything is perfect yet.
 
-Feature	Current limitation
+Feature	Limitation
 HDMI	External display output is unsupported
 Microphone	Intel SST microphone unsupported
 Sleep	S0ix deep sleep is not fully supported
 Continuity	Intel AWDL limitations prevent AirDrop, Handoff and Universal Clipboard
 Fingerprint	Reader unsupported
 
-These limitations are documented rather than hidden.
+These limitations are documented openly. The project is still a work in progress.
 
-08 / PROJECT STRUCTURE
+📁 Project Structure
 
 Huawei-MateBook-D16-2024-Hackintosh/
 │
@@ -276,22 +218,18 @@ Huawei-MateBook-D16-2024-Hackintosh/
 ├── README.md
 └── CHANGELOG.md
 
-09 / RELEASE HISTORY
+🚀 Release History
 
-<div align="center">
-<img src="https://img.shields.io/badge/CURRENT-v2.1.0-8B5CF6?style=for-the-badge" />
-</div>
-
-Version	Highlights
+Version	Changes
 v2.1.0	EFI size reduction, firmware cleanup, configuration cleanup and RTC improvements
 v2.0.0	Graphics acceleration, boot optimization and power-management improvements
 v1.0.0	Initial working configuration
 
 See CHANGELOG.md for additional details.
 
-10 / CREDITS
+❤️ Credits
 
-This project stands on the work of many talented open-source developers.
+This project would not be possible without the work of the Hackintosh community and open-source developers.
 
 Project	Contribution
 Acidanthera	OpenCore, Lilu and essential tools
@@ -300,29 +238,24 @@ VoodooI2C	I2C input support
 OpenIntelWireless	Intel wireless drivers
 CorpNewt	GenSMBIOS
 
-And everyone in the Hackintosh community who shares knowledge, experiments and solutions.
+Special thanks to everyone contributing to the Hackintosh ecosystem.
 
 ⸻
 
-<div align="center">
+⭐ Support the Project
 
-BUILT BY HAYARA
+If this project helped you, consider giving it a star!
 
 One laptop. One custom EFI. A lot of experimentation.
 
-If you find this project useful, leave a ⭐ and share it with others.
+⸻
 
-<a href="https://github.com/HayaraLV/Huawei-MateBook-D16-2024-Hackintosh">
-<img src="https://img.shields.io/badge/⭐_STAR_THIS_PROJECT-8B5CF6?style=for-the-badge&labelColor=09090B" />
-</a>
-<img src="https://img.shields.io/badge/MADE_WITH-☕_AND_DETERMINATION-27272A?style=flat-square" />
+<p align="center">
+
+Built by Hayara
 
 Huawei MateBook D 16 2024 · macOS Tahoe · OpenCore
 
-</div>
+Open-source project · Use at your own risk
 
-⸻
-
-<div align="center">
-<sub>© HayaraLV · Open-source project · Use at your own risk</sub>
-</div>
+</p>
