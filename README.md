@@ -275,7 +275,7 @@ This project would not exist without the outstanding work of the Hackintosh comm
 | Project / Author       | Contribution                          |
 |------------------------|---------------------------------------|
 | Acidanthera            | OpenCore, Lilu and core tools         |
-| b00t0x                 | WhateverXe                            |
+| b00t0x                 | WhateverXe & CpuTopologyRebuild       |
 | VoodooI2C              | I2C input support                     |
 | OpenIntelWireless      | Intel wireless drivers                |
 | CorpNewt               | GenSMBIOS                             |
