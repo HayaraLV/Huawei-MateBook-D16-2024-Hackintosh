@@ -119,7 +119,8 @@ This configuration relies on **WhateverXe** to deliver full Metal 2 support.
 &nbsp;&nbsp;
 <img src="screenshots/geekbench-cpu.png" alt="CPU Benchmark" width="320">
 </div>
-> ⚠️ Issue (Fixing, CPU Stress ~ < 60%)
+> **Bench issue**
+> Issue (Fixing, CPU Stress ~ < 60%)
 ---
 
 ## ⚡ Performance & Power Management
