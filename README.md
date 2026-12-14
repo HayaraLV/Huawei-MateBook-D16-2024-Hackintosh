@@ -274,13 +274,7 @@ Huawei-MateBook-D16-2024-Hackintosh/
 
 ## 🚀 Changelog
 
-| Version    | Highlights                                                                 |
-|------------|----------------------------------------------------------------------------|
-| **v2.1.0** | EFI size reduction (~10 MB), slimmed firmware, cleaned kexts, RTC improvements |
-| **v2.0.0** | Graphics acceleration, boot optimization (~30–33 s), battery & power management |
-| **v1.0.0** | Initial working OpenCore 1.0.8 configuration with Metal 2                  |
-
-See [CHANGELOG.md](CHANGELOG.md) for full details.
+See [CHANGELOG.md](CHANGELOG.md) for details.
 
 ---
 
