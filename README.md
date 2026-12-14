@@ -227,13 +227,13 @@ sudo pmset -b lowpowermode 1
 
 ## ⚠️ Known Issues
 
-| Feature       | Limitation                                              |
-|---------------|---------------------------------------------------------|
-| HDMI          | External display output is unsupported                  |
-| Microphone    | Intel SST microphone is unsupported                     |
-| Sleep         | S0ix deep sleep is not fully supported                  |
-| Continuity    | AirDrop, Handoff and Universal Clipboard unavailable    |
-| Fingerprint   | Reader unsupported                                      |
+| Feature | Limitation |
+| :--- | :--- |
+| **HDMI** | External display output is unsupported |
+| **Microphone** | Intel SST microphone is unsupported |
+| **Sleep** | Deep sleep (`S0ix` / `S3`) is intentionally disabled via `pmset` (`standby 0`, `autopoweroff 0`) to prevent iGPU wake freezes |
+| **Continuity** | AirDrop, Handoff and Universal Clipboard unavailable |
+| **Fingerprint** | Reader unsupported |
 
 These limitations are documented openly. The project remains under active improvement.
 
@@ -252,7 +252,7 @@ Huawei-MateBook-D16-2024-Hackintosh/
 │       ├── Tools/
 │       └── config.plist
 ├── ACPI-Sources/
-├── screenshots/          ← put your images here
+├── screenshots/
 ├── README.md
 ├── CHANGELOG.md
 └── LICENSE
