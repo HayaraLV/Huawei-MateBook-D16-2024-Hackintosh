@@ -3,7 +3,18 @@
 All notable changes to the **Huawei MateBook D 16 2024 (MCLG-XX) OpenCore EFI** project will be documented in this file.
 
 ---
+## [v2.1.2] - 2026-12-14
 
+## What's Fixed in This Release
+
+### Bluetooth Firmware & System Stability (Intel AX211 CNVi)
+
+* **Restored full `IntelBluetoothFirmware.kext` (v2.5.0):** Fixed a regression introduced in v2.1.0 where stripping firmware blobs down to `ibt-19-*` prevented the Intel AX211 (`0x8087:0x0026`) controller from loading its firmware (`Address: NULL`, `Firmware Version: v0 c0`).
+* **Eliminated `bluetoothd` crash loop & high idle CPU usage:** With the proper firmware loaded, `bluetoothd` no longer crashes repeatedly (`EXC_GUARD`) in macOS Tahoe, stopping `ReportCrash` from consuming ~40% CPU in the background, fixing shutdown stalls, and improving idle battery efficiency.
+* **Added NVRAM Bluetooth fallback keys:** Configured `bluetoothExternalDongleFailed` (`00`) and `bluetoothInternalControllerInfo` in `config.plist` (`NVRAM -> Add / Delete`) for clean controller initialization with `BlueToolFixup`.
+
+
+---
 ## [v2.1.0] — 2026-12-13
 
 ### Optimized
