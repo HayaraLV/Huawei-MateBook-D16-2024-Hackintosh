@@ -120,9 +120,13 @@ This configuration relies on **WhateverXe** to deliver full Metal 2 support.
 <img src="screenshots/geekbench-cpu.png" alt="CPU Benchmark" width="320">
 </div>
 
-> **Bench issue**  
-> Issue Fixed. (Single-Core: 812 → 1250 +53.9%, Multi-Core: 4001 → 6013 +50.3%)
-   
+### CPU Topology & Benchmark Results (Geekbench 7.1.0)
+
+Added `CpuTopologyRebuild.kext` with `ProvideCurrentCpuInfo` so macOS properly separates **4 P-cores (8 threads with SMT)** from **4 E-cores (4 threads)**:
+
+* **Single-Core:** `812` → **`1250`** (**+53.9%**)
+* **Multi-Core:** `4001` → **`6013`** (**+50.3%**)
+
 ---
 
 ## ⚡ Performance & Power Management
