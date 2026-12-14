@@ -229,11 +229,11 @@ sudo pmset -b lowpowermode 1
 
 | Feature | Limitation |
 | :--- | :--- |
-| **HDMI** | External display output is unsupported |
-| **Microphone** | Intel SST microphone is unsupported |
-| **Sleep** | Deep sleep (`S0ix` / `S3`) is intentionally disabled via `pmset` (`standby 0`, `autopoweroff 0`) to prevent iGPU wake freezes |
-| **Continuity** | AirDrop, Handoff and Universal Clipboard unavailable |
-| **Fingerprint** | Reader unsupported |
+| **HDMI** | External display output is unsupported (`WhateverXe` limitation on 13th Gen iGPU) |
+| **Microphone** | Built-in Intel SST digital microphone is unsupported in macOS (3.5mm combo jack / USB / Bluetooth mics work) |
+| **Sleep** | Hardware limitation: `S0ix` / `S3` system sleep cannot wake the 13th Gen iGPU (`WhateverXe` with `-disablegfxfirmware`), causing a black screen freeze on wake. System sleep must be disabled via `pmset` |
+| **Continuity** | AirDrop, Handoff and Universal Clipboard unavailable (Intel AX211 limitation) |
+| **Fingerprint** | Power button fingerprint reader is unsupported |
 
 These limitations are documented openly. The project remains under active improvement.
 
