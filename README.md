@@ -131,6 +131,18 @@ Added `CpuTopologyRebuild.kext` with `ProvideCurrentCpuInfo` so macOS properly s
 
 ## ⚡ Performance & Power Management
 
+Recommended power settings required by this configuration (prevents black-screen freezes on lid close / idle):
+
+```bash
+sudo pmset -a disablesleep 1
+sudo pmset -a standby 0
+sudo pmset -a autopoweroff 0
+sudo pmset -a powernap 0
+sudo pmset -a tcpkeepalive 0
+sudo pmset -a proximitywake 0
+sudo pmset -b lowpowermode 1
+```
+
 ### Boot Optimization
 
 Significant work was done to eliminate long startup stalls caused by:
